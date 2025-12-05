@@ -1,0 +1,1 @@
+import React from 'react'; export default function App(){return(<div className='min-h-screen bg-white text-slate-800'><h1 className='text-4xl'>Hello LearningJoy</h1></div>);}
